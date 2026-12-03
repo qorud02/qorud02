@@ -6,6 +6,8 @@ I run F&B brands at [UNICUP COMPANY](https://www.unicupcompany.com), build pract
 
 F&B 브랜드 운영을 바탕으로 기업·기관 협업, 업무용 AI 도구와 활용 교육, 재현 가능한 데이터 분석을 합니다. 한국어·영어로 질문과 제안을 받습니다.
 
+**NVIDIA Inception Program Member** (UNICUP COMPANY, 2026.11) · **엔비디아 인셉션 프로그램 회원사**
+
 Contact: [ceo@unicupcompany.com](mailto:ceo@unicupcompany.com)
 
 [Career & public work / 경력과 활동](https://profile.unicupcompany.com/) · [AI training for organizations / 기관·기업 AI 교육](https://education.unicupcompany.com/)
