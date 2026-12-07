@@ -2,9 +2,9 @@
 
 [![GitHub Sponsors로 오픈소스 후원](https://img.shields.io/badge/GitHub_Sponsors-Support_my_work-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/qorud02)
 
-I run F&B brands at [UNICUP COMPANY](https://www.unicupcompany.com), build practical AI and Python tools, and work on reproducible research and open-source fixes.
+Founder & CEO of [UNICUP COMPANY](https://www.unicupcompany.com), a software and advisory company. I build **AI사장님 (AI Sajangnim)**, AI work automation for restaurants and small businesses, on 10 years of F&B experience, and I work on reproducible research and open-source fixes.
 
-F&B 브랜드 운영을 바탕으로 기업·기관 협업, 업무용 AI 도구와 활용 교육, 재현 가능한 데이터 분석을 합니다. 한국어·영어로 질문과 제안을 받습니다.
+외식업 10년 경력을 바탕으로 외식·소상공인 AI 업무 자동화 서비스 **AI사장님**을 만들고, 기업·기관 협업, 업무용 AI 활용 교육, 재현 가능한 데이터 분석을 합니다. 한국어·영어로 질문과 제안을 받습니다.
 
 **NVIDIA Inception Program Member** (UNICUP COMPANY, 2026.11) · **엔비디아 인셉션 프로그램 회원사**
 
@@ -54,6 +54,15 @@ My research combines foodservice operations with open data, statistical simulati
 
 ### Merged pull requests
 
+Member of [MLCommons](https://github.com/mlcommons) (Croissant) on GitHub.
+
+- MLCommons Croissant [#1074](https://github.com/mlcommons/croissant/pull/1074), [#1058](https://github.com/mlcommons/croissant/pull/1058): preserve timezone offsets when serializing midnight datetimes; fix the Titanic metadata paths in the Python README.
+- scikit-hep hist [#725](https://github.com/scikit-hep/hist/pull/725), [#726](https://github.com/scikit-hep/hist/pull/726): preserve count-axis ticks in `plot2d_full` side panels; document weighted fills and uncertainty error bars.
+- [iiif-prezi3 #310](https://github.com/iiif-prezi/iiif-prezi3/pull/310): load bundled extensions from string config paths.
+- [WP-CLI handbook #665](https://github.com/wp-cli/handbook/pull/665): fix PowerShell argument handling in the spam-comment deletion example.
+- [STFC cloud-image-builders #228](https://github.com/stfc/cloud-image-builders/pull/228): terminate generated sudoers entries with a newline.
+- [Rule2DRC #4](https://github.com/snu-mllab/Rule2DRC/pull/4): require every testcase execution to succeed.
+- [Open-Meteo python-requests #117](https://github.com/open-meteo/python-requests/pull/117): correct the test dependency group in the development setup command.
 - [Python Korean documentation #1201](https://github.com/python/python-docs-ko/pull/1201): translate three CSV dialect documentation paragraphs; merged into the 3.14 branch.
 
 - [mediation #81](https://github.com/kosukeimai/mediation/pull/81): return two-sided analytic TSLS p-values.
