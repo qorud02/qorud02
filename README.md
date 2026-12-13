@@ -45,10 +45,11 @@ My research combines foodservice operations with open data, statistical simulati
 
 ## Selected projects / 주요 프로젝트
 
+- **[TinyQuant Lab](https://github.com/qorud02/tinyquant-lab)**: pure-NumPy 8/4/3-bit weight quantization with real bit packing, held-out calibration and independent stored-model verification. The recorded 4-bit experiment reaches **97.46% mean test accuracy** with a **6.45× smaller model payload**; 25 unit tests run in CI. [Measured results](https://github.com/qorud02/tinyquant-lab/blob/main/docs/validation.md)
 - [F&B Menu Margin Kit](https://github.com/qorud02/fnb-margin-kit): menu contribution and sales-mix analysis with Korean CSV, VAT and delivery-platform costs. [Release v0.7.0](https://github.com/qorud02/fnb-margin-kit/releases/tag/v0.7.0)
 - [JSON Repr Probe](https://github.com/qorud02/json-repr-probe): detect JSON/CLI inconsistencies caused by ordering, formatting and Unicode. [Examples](https://github.com/qorud02/json-repr-probe/tree/main/examples)
 - [JUnit Evidence Gate](https://github.com/qorud02/junit-evidence-gate): check test counts, duplicate identities and skip budgets before accepting CI reports.
-- [Public Data Sentinel](https://github.com/qorud02/public-data-sentinel): existing offline CSV/TSV/JSON validation tools and documentation.
+- [Public Data Sentinel](https://github.com/qorud02/public-data-sentinel): validate offline CSV, TSV and JSON files against explicit data contracts.
 
 ## Selected open-source contributions / 주요 오픈소스 기여
 
@@ -81,4 +82,4 @@ Member of [MLCommons](https://github.com/mlcommons) (Croissant) on GitHub.
 
 Start with a runnable example or a reproducible bug. The contributor guides explain the tests and review process:
 
-[JSON Repr Probe](https://github.com/qorud02/json-repr-probe/blob/main/CONTRIBUTING.md) · [JUnit Evidence Gate](https://github.com/qorud02/junit-evidence-gate/blob/main/CONTRIBUTING.md) · [Public Data Sentinel](https://github.com/qorud02/public-data-sentinel/blob/main/CONTRIBUTING.md) · [F&B Menu Margin Kit](https://github.com/qorud02/fnb-margin-kit/blob/main/CONTRIBUTING.md)
+[TinyQuant Lab](https://github.com/qorud02/tinyquant-lab/issues) · [JSON Repr Probe](https://github.com/qorud02/json-repr-probe/blob/main/CONTRIBUTING.md) · [JUnit Evidence Gate](https://github.com/qorud02/junit-evidence-gate/blob/main/CONTRIBUTING.md) · [Public Data Sentinel](https://github.com/qorud02/public-data-sentinel/blob/main/CONTRIBUTING.md) · [F&B Menu Margin Kit](https://github.com/qorud02/fnb-margin-kit/blob/main/CONTRIBUTING.md)
